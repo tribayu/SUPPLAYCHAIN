@@ -1,0 +1,272 @@
+/* src/components/Dashboard.css */
+
+.dashboard-container {
+    display: flex;
+    background-color: #F3F4F6; /* Warna latar belakang konten utama */
+    min-height: 100vh;
+    font-family: Inter, system-ui, sans-serif;
+}
+
+/* ===== SIDEBAR STYLING ===== */
+.sidebar {
+    width: 260px;
+    background-color: #111827; /* Warna sidebar */
+    color: #9CA3AF;
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+}
+
+.sidebar-header {
+    margin-bottom: 2rem;
+}
+
+.sidebar-header h2 {
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.sidebar-header p {
+    margin: 0;
+    font-size: 0.8rem;
+}
+
+.sidebar-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-nav li {
+    margin-bottom: 0.5rem;
+}
+
+.sidebar-nav a {
+    color: #9CA3AF;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    transition: background-color 0.2s, color 0.2s;
+}
+.sidebar-nav a span {
+    margin-right: 0.75rem;
+    font-size: 1.2rem;
+}
+.sidebar-nav li.active a,
+.sidebar-nav a:hover {
+    background-color: #4A6CFD;
+    color: #FFFFFF;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+}
+
+.collapse-btn {
+    background: none;
+    border: 1px solid #374151;
+    color: #9CA3AF;
+    width: 100%;
+    padding: 0.75rem;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* ===== MAIN CONTENT STYLING ===== */
+.main-content {
+    flex-grow: 1;
+    padding: 2rem;
+    background-color: #EBF0FF; /* Warna background utama sesuai Figma */
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+.header-title h1 {
+    margin: 0;
+    color: #111827;
+}
+.header-title p {
+    margin: 0;
+    color: #6B7280;
+}
+
+.header-tools {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+.search-bar {
+    padding: 0.6rem 1rem;
+    border: 1px solid #D1D5DB;
+    border-radius: 8px;
+    width: 250px;
+}
+.notification-icon {
+    position: relative;
+    font-size: 1.5rem;
+}
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #EF4444;
+    color: white;
+    font-size: 0.7rem;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.user-name {
+    margin: 0;
+    font-weight: 600;
+    color: #111827;
+}
+.user-email {
+    margin: 0;
+    font-size: 0.8rem;
+    color: #6B7280;
+}
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #D1D5DB;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logout-btn {
+    background: none;
+    border: none;
+    color: #EF4444;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+
+/* ===== STATS GRID STYLING ===== */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.stat-card {
+    background-color: #FFFFFF;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 5px solid; /* Warna akan di-set via inline style */
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+.stat-card-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+.stat-card-info p {
+    margin: 0;
+    color: #6B7280;
+    font-size: 0.9rem;
+}
+.stat-card-info h2 {
+    margin: 0.25rem 0;
+    color: #111827;
+}
+.stat-card-info span {
+    font-size: 0.8rem;
+    color: #6B7280;
+}
+
+/* ===== DASHBOARD MAIN AREA (Chart & Activity) ===== */
+.dashboard-main-area {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+}
+.card {
+    background-color: #FFFFFF;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+.card h3 {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    color: #111827;
+    text-transform: capitalize;
+}
+
+/* Chart Card Styling */
+.chart-placeholder {
+    height: 250px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+}
+.bar {
+    background-color: #4A6CFD;
+    width: 100%;
+    border-radius: 4px 4px 0 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    color: #111827;
+    position: relative;
+}
+.bar span {
+    position: absolute;
+    bottom: -25px;
+    font-size: 0.8rem;
+}
+
+/* Activity Card Styling */
+.activity-feed {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.activity-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.activity-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.activity-details p {
+    margin: 0;
+    font-weight: 500;
+    color: #111827;
+}
+.activity-details span {
+    font-size: 0.8rem;
+    color: #6B7280;
+}
